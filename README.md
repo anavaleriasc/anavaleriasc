@@ -1,21 +1,21 @@
 # Ana Valéria Silva Coelho
 
-Ciência da Computação (UFPI) · Inteligência Artificial · Visão Computacional · LLMs · Desenvolvimento de Software
+Computer Science (UFPI) · Artificial Intelligence · Computer Vision · LLMs · Software Development
 
-## Áreas de interesse
+## Areas of Interest
 
-- Inteligência Artificial e Machine Learning
-- Visão Computacional e processamento de imagens
-- LLMs, RAG e IA generativa
-- Desenvolvimento de software e APIs
+- Artificial Intelligence & Machine Learning
+- Computer Vision & Image Processing
+- LLMs, RAG & Generative AI
+- Software Development & APIs
 
-## Projetos
+## Projects
 
-- [Reconhecedor-de-LIBRAS](https://github.com/anavaleriasc/Reconhecedor-de-LIBRAS) — reconhecimento do alfabeto manual em Libras por webcam (MediaPipe + Scikit-learn, API FastAPI)
-- [Leitor-de-gabaritos](https://github.com/anavaleriasc/Leitor-de-gabaritos) — leitura automática de cartão-resposta a partir de foto, com PDI clássico em OpenCV/NumPy
-- [TCA-Chatbot](https://github.com/anavaleriasc/TCA-Chatbot) — chatbot multiusuário com LangChain/FastAPI, Docker e AWS EC2
-- [JamScript](https://github.com/anavaleriasc/JamScript) — compilador com gramática ANTLR e backend LLVM IR
-- [CG-Game](https://github.com/anavaleriasc/CG-Game) — Pega Totó!, jogo 3D em C++/OpenGL (Computação Gráfica/UFPI)
+- [Reconhecedor-de-LIBRAS](https://github.com/anavaleriasc/Reconhecedor-de-LIBRAS) — manual alphabet recognition in Libras via webcam (MediaPipe + Scikit-learn, FastAPI API)
+- [Leitor-de-gabaritos](https://github.com/anavaleriasc/Leitor-de-gabaritos) — automatic answer-sheet reading from a photo, with classic image processing in OpenCV/NumPy
+- [TCA-Chatbot](https://github.com/anavaleriasc/TCA-Chatbot) — multi-user chatbot with LangChain/FastAPI, Docker and AWS EC2
+- [JamScript](https://github.com/anavaleriasc/JamScript) — compiler with ANTLR grammar and LLVM IR backend
+- [CG-Game](https://github.com/anavaleriasc/CG-Game) — Pega Totó!, 3D game in C++/OpenGL (Computer Graphics/UFPI)
 
 ## Stack
 
